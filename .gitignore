@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*~
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build & dist
+build/
+dist/
+target/
+node_modules/
+
+# Logs
+*.log
+logs/
